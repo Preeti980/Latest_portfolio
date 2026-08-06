@@ -3,41 +3,95 @@ import { useEffect, useRef, useState } from "react";
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Frontend Development",
     color: "#64ffda",
     skills: [
-      { name: "React / Next.js", level: 95 },
-      { name: "TypeScript", level: 80 },
-      { name: "Tailwind CSS", level: 92 },
-      { name: "HTML / CSS", level: 98 },
+      { name: "React.js", level: 95 },
+      { name: "Next.js", level: 93 },
+      { name: "JavaScript (ES6+)", level: 95 },
+      { name: "TypeScript", level: 90 },
+      { name: "HTML5 / CSS3", level: 98 },
+      { name: "Tailwind CSS", level: 95 },
+      { name: "Redux", level: 82 },
+      { name: "Bootstrap", level: 90 },
     ],
   },
   {
-    title: "Backend",
+    title: "Backend & AI",
     color: "#c084fc",
     skills: [
-      { name: "Node.js / Express", level: 88 },
-      { name: "Python ", level: 70 },
-      { name: "REST APIs", level: 80 },
-      { name: "Strapi", level: 70 },
+      { name: "Node.js", level: 90 },
+      { name: "Express.js", level: 90 },
+      { name: "Python", level: 85 },
+      { name: "REST API Development", level: 90 },
+      { name: "AI / LLM Integration", level: 86 },
+      { name: "Meta Graph API", level: 82 },
+      { name: "Strapi CMS", level: 75 },
     ],
   },
   {
-    title: "Tools & Cloud",
+    title: "Data Science",
+    color: "#38bdf8",
+    skills: [
+      { name: "NumPy", level: 82 },
+      { name: "Pandas", level: 84 },
+      { name: "Matplotlib", level: 80 },
+      { name: "Seaborn", level: 80 },
+      { name: "Data Visualization", level: 82 },
+    ],
+  },
+  {
+    title: "Database & DevOps",
     color: "#f472b6",
     skills: [
-      { name: "Git / GitHub", level: 90 },
-      { name: "Docker", level: 50 },
-      { name: "AWS / Vercel", level: 70 },
-      { name: "PostgreSQL / MongoDB", level: 80 },
+      { name: "MongoDB", level: 88 },
+      { name: "PostgreSQL", level: 84 },
+      { name: "Git / GitHub", level: 93 },
+      { name: "Docker", level: 65 },
+      { name: "AWS", level: 72 },
+      { name: "Vercel", level: 90 },
     ],
   },
 ];
 
 const techStack = [
-  "React", "Next.js", "TypeScript", "Node.js", "Python",
-  "Tailwind", "Docker", "AWS", "PostgreSQL", "MongoDB",
-   "Git", "Figma", "Strapi","OpenAI", "ClaudeAI","etc"
+  "React.js",
+  "Next.js",
+  "JavaScript",
+  "TypeScript",
+  "HTML5",
+  "CSS3",
+  "Tailwind CSS",
+  "Bootstrap",
+  "Redux",
+
+  "Node.js",
+  "Express.js",
+  "Python",
+  "REST APIs",
+
+  "MongoDB",
+  "PostgreSQL",
+
+  "NumPy",
+  "Pandas",
+  "Matplotlib",
+  "Seaborn",
+  "Data Visualization",
+
+  "Git",
+  "GitHub",
+  "Docker",
+  "AWS",
+  "Vercel",
+  "Figma",
+
+  "OpenAI API",
+  "Claude AI",
+  "LLMs",
+  "Prompt Engineering",
+  "Meta Graph API",
+  "Strapi CMS"
 ];
 
 export default function Skills() {
@@ -123,7 +177,7 @@ export default function Skills() {
         {/* Tech tag cloud */}
         <div className="reveal" style={{ transitionDelay: "0.4s" }}>
           <p className="text-slate-500 text-sm font-mono text-center mb-6">
-            // technologies I work with
+            Technologies I have worked with and am proficient in:
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {techStack.map((tech, i) => (

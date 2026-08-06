@@ -3,34 +3,88 @@ import { useEffect, useRef, useState } from "react";
 
 const projects = [
   {
+    title: "AI Task Processing Platform",
+    description:
+      "A production-ready AI task processing platform with JWT authentication, asynchronous task execution using Redis and Python workers, containerized microservices, Kubernetes deployment, and GitOps automation with Argo CD and GitHub Actions.",
+    tech: [
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Argo CD",
+      "GitHub Actions"
+    ],
+    github: "https://github.com/Preeti980/AI-Task-Platform",
+    live: "",
+    tag: "AI Full Stack",
+  },
+
+  {
+    title: "AI Feedback Analyzer",
+    description:
+      "An AI-powered customer feedback analytics platform that performs sentiment analysis, feedback categorization, urgency prediction, topic extraction, and AI-generated summaries using Groq AI. Includes an interactive analytics dashboard with charts, search, and filtering.",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Groq AI",
+      "Tailwind CSS",
+      "Recharts"
+    ],
+    github: "https://github.com/Preeti980/ai-feedback-analyzer",
+    live: "https://ai-feedback-analyzer-58qw.vercel.app/",
+    tag: "AI Full Stack",
+  },
+
+  {
     title: "E-Commerce Platform",
     description:
-      "A full-stack e-commerce app with real-time inventory, Payment gateway, and admin dashboard.",
-    tech: ["React", "Express.js", "Node.js", "MongoDB"],
+      "A full-stack e-commerce platform with authentication, product management, shopping cart, payment integration, and an admin dashboard built using the MERN stack.",
+    tech: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
     github: "https://github.com/Preeti980/",
     live: "https://ecommerce-project-app-l9af.onrender.com/",
     tag: "Full Stack",
   },
+
   {
-    title: "Business Web",
+    title: "Business Seller Dashboard",
     description:
-  "A modern and responsive business website UI built using React and Tailwind CSS, designed to showcase services, portfolio, and company information with a clean, professional layout and smooth user experience.",
-    tech: ["React", "Node.js", "Tailwind", "Typescript"],
-    github: "https://github.com/Preeti980/Business_website_UI/tree/main",
-    live: "https://businessuife.netlify.app/",
-    tag: "Frontend",
-  },
-  {
-    title: "Business Seller DashBoard",
-    description:
-  "A responsive business seller dashboard built with Next.js and Tailwind CSS, designed to manage products, track performance, and visualize key metrics through interactive charts and a clean admin interface.",
-    tech: ["Next.js", "Typescript", "Tailwind", "Chart.js"],
+      "A responsive seller dashboard built with Next.js and Tailwind CSS featuring analytics charts, product management, performance tracking, and a clean admin interface.",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Chart.js"
+    ],
     github: "https://github.com/Preeti980/Admin_Seller_Dashboard",
     live: "https://adminsellerdb.netlify.app/",
     tag: "Frontend",
   },
-  
-  
+
+  {
+    title: "Business Website",
+    description:
+      "A modern, responsive business website built with React and Tailwind CSS to showcase company services, portfolio, and business information with a clean and professional user experience.",
+    tech: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    github: "https://github.com/Preeti980/Business_website_UI",
+    live: "https://businessuife.netlify.app/",
+    tag: "Frontend",
+  },
 ];
 
 const tags = ["All", "Full Stack", "Frontend", "Backend", "Tool"];

@@ -2,32 +2,86 @@
 import { useEffect, useRef } from "react";
 
 const experiences = [
+ {
+  role: "AI Full Stack Developer",
+  company: "Cloudus Infotech Pvt. Ltd.",
+  period: "June 2026 – July 2026",
+  location: "Remote",
+  points: [
+    "Built AI-powered full-stack features using Next.js, React, TypeScript, Node.js, Express.js, and Python.",
+    "Leveraged Claude AI and ChatGPT for AI-assisted (vibe) development to accelerate feature implementation, debugging, refactoring, and code generation while maintaining production-quality standards.",
+    "Integrated AI/LLM APIs into product workflows with reusable and scalable architecture.",
+    "Developed Meta Graph API and REST API integrations for social media automation and data synchronization.",
+    "Collaborated with design, backend, and product teams to deliver responsive, high-performance applications.",
+  ],
+  tech: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Express.js",
+    "Python",
+    "Claude AI",
+    "ChatGPT",
+    "LLMs",
+    "Meta Graph API",
+    "REST API",
+  ],
+},
   {
-      role: "Frontend Developer ",
-    company: "Metasys",
-    period: "2026 – Present",
+    role: "Frontend Team Lead",
+    company: "Metasys Consulting",
+    period: "March 2026 – May 2026",
     location: "Remote",
     points: [
-       "Working on modern frontend development using React.js, Next.js, Tailwind CSS, and Typescript.",
-      "Building responsive and user-friendly UI components for real-world applications.",
-      "Collaborating with team members to improve design consistency and performance.",
+      "Promoted from Frontend Developer Intern to Frontend Team Lead within 1.5 months based on performance.",
+      "Built responsive dashboard applications using Next.js, React, TypeScript, and Tailwind CSS.",
+      "Developed reusable UI components and integrated REST APIs with backend services.",
+      "Mentored frontend developers while maintaining clean, scalable, and maintainable code standards.",
     ],
-    tech: ["React", "TypeScript", "Next.js", "Tailwind"],
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "REST API",
+    ],
   },
-   {
+  {
+    role: "Frontend Developer Intern",
+    company: "Metasys Consulting",
+    period: "February 2026 – March 2026",
+    location: "Remote",
+    points: [
+      "Developed responsive web interfaces using React.js, Next.js, TypeScript, and Tailwind CSS.",
+      "Implemented reusable UI components and collaborated with senior developers on production projects.",
+      "Worked closely with backend teams to integrate APIs and improve user experience.",
+    ],
+    tech: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+    ],
+  },
+  {
     role: "Web Development Intern",
     company: "Oasis Infobyte",
-    period: "2024 – 2024",
+    period: "2024",
     location: "Remote",
     points: [
       "Completed a 2-month internship focused on web development and UI design.",
-      "Built projects using React.js, Node.js, and modern frontend technologies.",
+      "Built projects using React.js, Node.js, JavaScript, and modern frontend technologies.",
       "Gained hands-on experience in developing responsive and dynamic web applications.",
     ],
-    tech: ["React.js", "Node.js", "JavaScript", "Tailwind CSS"],
+    tech: [
+      "React.js",
+      "Node.js",
+      "JavaScript",
+      "Tailwind CSS",
+    ],
   },
 ];
-
 export default function Experience() {
   const sectionRef = useRef<HTMLElement>(null);
 
