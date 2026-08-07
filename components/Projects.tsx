@@ -3,27 +3,6 @@ import { useEffect, useRef, useState } from "react";
 
 const projects = [
   {
-    title: "AI Task Processing Platform",
-    description:
-      "A production-ready AI task processing platform with JWT authentication, asynchronous task execution using Redis and Python workers, containerized microservices, Kubernetes deployment, and GitOps automation with Argo CD and GitHub Actions.",
-    tech: [
-      "Next.js",
-      "Node.js",
-      "Express.js",
-      "Python",
-      "MongoDB",
-      "Redis",
-      "Docker",
-      "Kubernetes",
-      "Argo CD",
-      "GitHub Actions"
-    ],
-    github: "https://github.com/Preeti980/AI-Task-Platform",
-    live: "",
-    tag: "AI Full Stack",
-  },
-
-  {
     title: "AI Feedback Analyzer",
     description:
       "An AI-powered customer feedback analytics platform that performs sentiment analysis, feedback categorization, urgency prediction, topic extraction, and AI-generated summaries using Groq AI. Includes an interactive analytics dashboard with charts, search, and filtering.",
@@ -41,6 +20,28 @@ const projects = [
     live: "https://ai-feedback-analyzer-58qw.vercel.app/",
     tag: "AI Full Stack",
   },
+  {
+    title: "AI Task Processing Platform",
+    description:
+      "A production-ready AI task processing platform with JWT authentication, asynchronous task execution using Redis and Python workers, containerized microservices, Kubernetes deployment, and GitOps automation with Argo CD and GitHub Actions.",
+    tech: [
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "Kubernetes",
+      "Argo CD",
+      "GitHub Actions"
+    ],
+    github: "https://github.com/Preeti980/AI-Task-Platform",
+    live: "https://github.com/Preeti980/AI-Task-Platform",
+    tag: "AI Full Stack",
+  },
+
+  
 
   {
     title: "E-Commerce Platform",
